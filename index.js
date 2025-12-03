@@ -1,2 +1,7 @@
-function saludo () 
+function saludo () {
 alert ("hola mundo");
+}
+
+function saludo2 ()     {
+    alert("hola mundo 2")
+}
